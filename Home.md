@@ -32,7 +32,7 @@ Der CAN-Bus GUI Simulator ist ein fortschrittliches Tool zur Simulation, Analyse
 
 ## Technische Spezifikationen
 
-- ** Verfügbar für macOS.
+- Verfügbar für macOS.
 - **Entwicklungsumgebung:** Gebaut mit modernen Programmiersprachen und Frameworks.
 - **Schnittstellen:** Einfache Integration und Konnektivität mit Hardware- und Software-Simulatoren.
 
