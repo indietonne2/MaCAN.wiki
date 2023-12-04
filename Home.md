@@ -1,8 +1,7 @@
 Welcome to the MaCAN wiki!
 # CAN-Bus GUI Simulator Wiki
 
-![](https://github.com/indietonne2/MaCAN/blob/main/Ressources/DALL%C2%B7E%202023-12-04%2022.00.47%20-%20A%20professional%20and%20high-tech%20promotional%20image%20for%20the%20MaCAN%20CAN-Bus%20Simulator.%20The%20image%20includes%20a%20modern%20Mac%20computer%20to%20show%20compatibility%20with%20Ma.png)
-
+![MaCAN Logo](https://github.com/indietonne2/MaCAN/blob/main/Ressources/DALL·E%202023-12-04%2022.00.47%20-%20A%20professional%20and%20high-tech%20promotional%20image%20for%20the%20MaCAN%20CAN-Bus%20Simulator.%20The%20image%20includes%20a%20modern%20Mac%20computer%20to%20show%20compatibility%20with%20Ma.png)
 
 Willkommen zur Wiki-Seite des CAN-Bus GUI Simulators. Hier finden Sie detaillierte Informationen über den Simulator, seine Funktionen, technische Spezifikationen, Anleitungen zur Installation und Verwendung sowie weitere nützliche Ressourcen.
 
